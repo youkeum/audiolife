@@ -7,6 +7,13 @@ const nextConfig = {
     imageSizes: [64, 96, 160, 240],
     minimumCacheTTL: 86400
   },
+  async redirects() {
+    return [{
+      source: "/columns/naver-224498116467",
+      destination: "/columns/224498116467",
+      permanent: true
+    }];
+  },
   async headers() {
     return [{
       source: "/_post-images/:file",
