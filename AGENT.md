@@ -188,9 +188,10 @@
 - trailliiultra.md | 2026-06-14 | EARPHONE | 오리올루스 트라일리 울트라 IEM 시스템
 - vcemini.md | 2026-03-25 | VINYL | 프로젝트 오디오 VC-E mini
 - wiimbar.md | 2026-06-04 | SOUNDBAR | 윔(WiiM) 바(Bar)
-- Reviews (37):
+- Reviews (38):
 - 224493605789.md | 2026-11-26 | SPEAKER | 캠브리지오디오 L/R M, 서브우퍼 없이 어디까지 들을 수 있을까
 - 224496355994.md | 2026-11-28 | EVENT | 올해 처음이자 마지막 하이파이 오디오쇼, 오디오엑스포서울 2026
+- 224499903606.md | 2026-12-01 | EARPHONE | 페이스 오디오 U1000 - 왜 상급기인지 소리로 증명해 주마
 - RS275.md | 2026-03-03 | HEADPHONE | 젠하이저 RS275
 - ap80promax.md | 2026-07-28 | DAP | 하이디즈 AP80 PRO MAX
 - arranger.md | 2026-05-06 | HEADPHONE | 오스트리안 오디오 어레인저(Arranger)
@@ -227,6 +228,7 @@
 - taoc.md | 2026-03-01 | AUDIO RACK | 타옥 ASR III & CSR
 - yena.md | 2026-07-23 | AV | 돌비 애트모스와 다른 오로3D의 매력
 - Columns (41):
+- 224498116467.md | 2026-11-30 | COLUMN | 포시 오디오로 본 중국식 하이파이의 미래
 - headphonestycolumn1.md | 2026-03-31 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(1)
 - headphonestycolumn2.md | 2026-04-06 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(2)
 - headphonestycolumn3.md | 2026-04-08 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(3)
@@ -267,7 +269,6 @@
 - naver-224483926548.md | 2026-11-19 | COLUMN | 몸과 마음이 추운 시기에, 다니엘 호프 <Born in Ukraine>
 - naver-224488545116.md | 2026-11-23 | COLUMN | 피로할 만큼 쏟아지는 신제품, 꼭 신제품을 골라야 할까?
 - naver-224491530095.md | 2026-11-25 | COLUMN | 타이달의 AI 음악 퇴출 예고, 생각해 볼 문제들
-- naver-224498116467.md | 2026-11-30 | COLUMN | 포시 오디오로 본 중국식 하이파이의 미래
 
 ## 8) 재시작 체크리스트
 1. `npm install` 후 `npm run dev` 실행
@@ -291,7 +292,7 @@
 ---
 
 ## 10) 현재 상태 확인
-- 콘텐츠 개수: articles=93, reviews=37, columns=41
+- 콘텐츠 개수: articles=93, reviews=38, columns=41
 - 현재 브랜치: `git branch --show-current`
 - 마지막 커밋: `git log -1 --oneline`
 - 워킹트리 상태: `git status --short`
