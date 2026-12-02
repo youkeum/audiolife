@@ -227,8 +227,9 @@
 - stella.md | 2026-03-11 | IEM | 아스텔앤컨 & 볼크오디오 스텔라
 - taoc.md | 2026-03-01 | AUDIO RACK | 타옥 ASR III & CSR
 - yena.md | 2026-07-23 | AV | 돌비 애트모스와 다른 오로3D의 매력
-- Columns (41):
+- Columns (42):
 - 224498116467.md | 2026-11-30 | COLUMN | 포시 오디오로 본 중국식 하이파이의 미래
+- 224501238919.md | 2026-12-02 | COLUMN | AI로 인한 오디오의 생명 연장
 - headphonestycolumn1.md | 2026-03-31 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(1)
 - headphonestycolumn2.md | 2026-04-06 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(2)
 - headphonestycolumn3.md | 2026-04-08 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(3)
@@ -292,7 +293,7 @@
 ---
 
 ## 10) 현재 상태 확인
-- 콘텐츠 개수: articles=93, reviews=38, columns=41
+- 콘텐츠 개수: articles=93, reviews=38, columns=42
 - 현재 브랜치: `git branch --show-current`
 - 마지막 커밋: `git log -1 --oneline`
 - 워킹트리 상태: `git status --short`
