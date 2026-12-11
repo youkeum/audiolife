@@ -188,12 +188,13 @@
 - trailliiultra.md | 2026-06-14 | EARPHONE | 오리올루스 트라일리 울트라 IEM 시스템
 - vcemini.md | 2026-03-25 | VINYL | 프로젝트 오디오 VC-E mini
 - wiimbar.md | 2026-06-04 | SOUNDBAR | 윔(WiiM) 바(Bar)
-- Reviews (40):
+- Reviews (41):
 - 224493605789.md | 2026-11-26 | SPEAKER | 캠브리지오디오 L/R M, 서브우퍼 없이 어디까지 들을 수 있을까
 - 224496355994.md | 2026-11-28 | EVENT | 올해 처음이자 마지막 하이파이 오디오쇼, 오디오엑스포서울 2026
 - 224499903606.md | 2026-12-01 | EARPHONE | 페이스 오디오 U1000 - 왜 상급기인지 소리로 증명해 주마
 - 224504142268.md | 2026-12-04 | EARPHONE | 이름도 특이하고 소리도 특이하고, 우푸스엑스 OP.22
 - 224507786732.md | 2026-12-07 | EARPHONE | 밤하늘에서 이름을 따온 이어폰들, 스타리 오디오 시지지&요조라&볼리드
+- 224512145192.md | 2026-12-11 | SOFTWARE | 맥에서의 애플뮤직 비트퍼펙트, 쓸 만한 게 나왔다? 네이티브레이트(Nativerate)
 - RS275.md | 2026-03-03 | HEADPHONE | 젠하이저 RS275
 - ap80promax.md | 2026-07-28 | DAP | 하이디즈 AP80 PRO MAX
 - arranger.md | 2026-05-06 | HEADPHONE | 오스트리안 오디오 어레인저(Arranger)
@@ -295,7 +296,7 @@
 ---
 
 ## 10) 현재 상태 확인
-- 콘텐츠 개수: articles=93, reviews=40, columns=42
+- 콘텐츠 개수: articles=93, reviews=41, columns=42
 - 현재 브랜치: `git branch --show-current`
 - 마지막 커밋: `git log -1 --oneline`
 - 워킹트리 상태: `git status --short`
