@@ -94,9 +94,10 @@
 - 도메인 정책(`middleware.ts`): `www.audiolife.kr` -> `audiolife.kr` 308 리다이렉트
 
 ## 7) 현재 콘텐츠 인덱스
-- Articles (93):
+- Articles (94):
 - 1000x.md | 2026-05-14 | HEADPHONE | 소니 1000X 콜렉션(The ColleXion)
 - 1000xm6.md | 2026-02-17 | IEM | 소니 WF-1000XM6 등장
+- 224516799487.md | 2026-12-15 | DAC | 퓨리파이 EigenDAC을 파다 보니 궁금한 게 계속 나옵니다.
 - Ecoute_th2.md | 2026-02-12 | HEADPHONE | Écoute TH2
 - SL1500CS.md | 2026-02-24 | TURNTABLE | 테크닉스 SL-1500CS
 - a550.md | 2026-04-25 | HEADPHONE | 코스(KOSS) A/550
@@ -296,7 +297,7 @@
 ---
 
 ## 10) 현재 상태 확인
-- 콘텐츠 개수: articles=93, reviews=41, columns=42
+- 콘텐츠 개수: articles=94, reviews=41, columns=42
 - 현재 브랜치: `git branch --show-current`
 - 마지막 커밋: `git log -1 --oneline`
 - 워킹트리 상태: `git status --short`
