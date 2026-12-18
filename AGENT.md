@@ -231,12 +231,13 @@
 - stella.md | 2026-03-11 | IEM | 아스텔앤컨 & 볼크오디오 스텔라
 - taoc.md | 2026-03-01 | AUDIO RACK | 타옥 ASR III & CSR
 - yena.md | 2026-07-23 | AV | 돌비 애트모스와 다른 오로3D의 매력
-- Columns (45):
+- Columns (46):
 - 224498116467.md | 2026-11-30 | COLUMN | 포시 오디오로 본 중국식 하이파이의 미래
 - 224501238919.md | 2026-12-02 | COLUMN | AI로 인한 오디오의 생명 연장
 - 224517441960.md | 2026-12-15 | COLUMN | 시러스로직 CS4308, 퓨리파이가 이 칩을 선택한 이유
 - 224518990950.md | 2026-12-16 | COLUMN | PWM과 FIR에 관해
 - 224520574604.md | 2026-12-17 | COLUMN | EigenDAC의 ASRC는 뭐가 다를까
+- 224522090067.md | 2026-12-18 | COLUMN | 디지털 필터의 링잉과 에일리어싱
 - headphonestycolumn1.md | 2026-03-31 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(1)
 - headphonestycolumn2.md | 2026-04-06 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(2)
 - headphonestycolumn3.md | 2026-04-08 | COLUMN | 당연한 듯, 당연하지 않은 오디오파일을 위한 조언들(3)
@@ -300,7 +301,7 @@
 ---
 
 ## 10) 현재 상태 확인
-- 콘텐츠 개수: articles=94, reviews=41, columns=45
+- 콘텐츠 개수: articles=94, reviews=41, columns=46
 - 현재 브랜치: `git branch --show-current`
 - 마지막 커밋: `git log -1 --oneline`
 - 워킹트리 상태: `git status --short`
